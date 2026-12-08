@@ -47,14 +47,9 @@
 
 ### ⚙️ Technical Stack
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | `Python` · `C` · `C++` · `Embedded C` · `MATLAB` |
-| **ML & Edge AI** | `Tsetlin Machines` · `TinyML` · `Edge AI` · `CNNs / LSTMs` · `Scikit-Learn` · `OpenCV` |
-| **Embedded & IoT** | `ESP32 (S3, C3, P4)` · `FreeRTOS` · `PlatformIO` · `Raspberry Pi 4` · `NVIDIA Jetson (Nano, AGX)` · `ROS` · `USRP E312` · `TI mmWave Radar` |
-| **HPC & Systems** | `Parallel Computing` · `Performance Profiling` · `Linux / Ubuntu` · `Git` · `Docker` · `NumPy` · `Pandas` |
-| **AI Dev Tools** | `Claude Code` · `OpenAI Codex` · `Gemini` |
-| **Domains** | `IoT Security` · `Real-Time Intrusion Detection (IDS)` · `Cyber-Physical Systems` · `RF & Radar Signal Processing` |
+<div align="center">
+  <img src="./assets/tech-stack.svg" alt="Technical Stack — Languages, ML & Edge AI, Embedded & Hardware, HPC & Systems, AI Dev Tools, Domains" width="100%"/>
+</div>
 
 ---
 
