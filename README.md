@@ -15,8 +15,7 @@
 <a href="https://rakesh2109.github.io/personal/"><img src="./assets/badge-portfolio.svg" alt="Portfolio Website" height="34"/></a>&nbsp;
 <a href="https://scholar.google.com/citations?user=XA5bXDgAAAAJ"><img src="./assets/badge-scholar.svg" alt="Google Scholar — 13 Papers" height="34"/></a>&nbsp;
 <a href="https://www.linkedin.com/in/rakesh2109/"><img src="./assets/badge-linkedin.svg" alt="LinkedIn" height="34"/></a>&nbsp;
-<a href="mailto:yrakesh2109@gmail.com"><img src="./assets/badge-email.svg" alt="Email" height="34"/></a>&nbsp;
-<img src="https://komarev.com/ghpvc/?username=Rakesh2109&label=PROFILE%20VIEWS&color=0f766e&style=for-the-badge" alt="Profile Views" height="34"/>
+<a href="mailto:yrakesh2109@gmail.com"><img src="./assets/badge-email.svg" alt="Email" height="34"/></a>
 
 </div>
 
