@@ -7,7 +7,7 @@
 <br/>
 
 <a href="https://rakesh2109.github.io/personal/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&lines=Enhancing+Tsetlin+Machines+for+Real-Time+Edge+IDS;On-Device+ESP32+Training+%C2%B7+Booleanisation+%C2%B7+Model+Integrity;Multi-Sensor+mmWave+Radar+%2B+ROS+%2B+Jetson+Fusion" alt="Research Focus"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&lines=Enhancing+Tsetlin+Machines+for+Real-Time+Edge+IDS;On-Device+ESP32+Training+%C2%B7+Booleanisation+%C2%B7+Tampering+Analysis;Real-Time+Edge+AI+%26+Embedded+IoT+Security" alt="Research Focus"/>
 </a>
 
 <br/>
@@ -39,7 +39,12 @@
 
 - **Resource-Efficient On-Device Training (`ESP32`):** Designing embedded Tsetlin Machine training and inference pipelines tailored for microcontroller SRAM, latency, and energy budgets.
 - **Compact Booleanisation & Lightweight IDS:** Building bit-packed feature representations and low-footprint Tsetlin Machine architectures for real-time edge intrusion detection.
-- **Post-Training Model Integrity:** Investigating adversarial tampering in deployed Tsetlin Machine artifacts—specifically clause suppression and sign-aware weight nullification—and designing defenses.
+- **Post-Training Model Integrity:** Investigating post-training tampering in Tsetlin Machine artifacts, analyzing clause suppression and sign-aware weight nullification.
+
+---
+
+### 🛰️ Previous Work (*ACPS Research Group, 2021–2024*)
+
 - **Multi-Sensor & RF Intelligence:** Real-time fusion of TI mmWave radar (`1842/2243`), RGB/thermal cameras, GNSS, and 5G/USRP E312 sensing streams in **ROS** on Raspberry Pi 4 and NVIDIA Jetson (`Nano`, `AGX`).
 
 ---
