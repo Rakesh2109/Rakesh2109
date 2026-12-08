@@ -60,7 +60,7 @@
 
 ### 🤝 Connect
 
-Open to research collaborations, **U.S. O-1A / cap-exempt research roles**, European engineering teams, and global remote opportunities in **Edge AI, Embedded ML, and IoT Security**.
+Open to research collaborations and engineering or research scientist roles in **Edge AI, Embedded ML, and IoT Security** across Europe, the U.S., and remote-first teams worldwide.
 
 - 🌐 **Portfolio & PDFs:** [rakesh2109.github.io/personal](https://rakesh2109.github.io/personal/)
 - 🎓 **Google Scholar:** [scholar.google.com/citations?user=XA5bXDgAAAAJ](https://scholar.google.com/citations?user=XA5bXDgAAAAJ)
