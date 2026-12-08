@@ -52,9 +52,9 @@
 
 ---
 
-### 🤝 Connect
+### 🤝 Let's Collaborate!
 
-Open to research collaborations and engineering or research scientist roles in **Edge AI, Embedded ML, and IoT Security** across Europe, the U.S., and remote-first teams worldwide.
+I'm always excited to connect on research collaborations, technical discussions, and new frontiers in **Edge AI, Tsetlin Machines, Embedded Systems, IoT Security, and RF/Radar Signal Processing**. Whether you're building resource-constrained intelligence or tackling real-time security at the edge, feel free to reach out—let's build something impactful together!
 
 - 🌐 **Portfolio & PDFs:** [rakesh2109.github.io/personal](https://rakesh2109.github.io/personal/)
 - 🎓 **Google Scholar:** [scholar.google.com/citations?user=XA5bXDgAAAAJ](https://scholar.google.com/citations?user=XA5bXDgAAAAJ)
