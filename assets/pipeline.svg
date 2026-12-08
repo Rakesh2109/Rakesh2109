@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 130" width="100%" role="img" aria-label="SecureIoTM Four-Stage Edge AI Pipeline">
+  <rect width="900" height="130" rx="12" fill="#0d1117" stroke="#1f2937" stroke-width="1.2"/>
+
+  <!-- Base signal path -->
+  <path id="signalPath" d="M 95 58 C 180 16, 250 16, 335 58 C 420 16, 480 16, 565 58 C 650 16, 720 16, 805 58" fill="none" stroke="#1f2937" stroke-width="2.2" stroke-dasharray="4 5"/>
+
+  <!-- Animated trace highlight -->
+  <path d="M 95 58 C 180 16, 250 16, 335 58 C 420 16, 480 16, 565 58 C 650 16, 720 16, 805 58" fill="none" stroke="#2dd4bf" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="160 650">
+    <animate attributeName="stroke-dashoffset" from="810" to="0" dur="3.6s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Glowing packet riding the curve -->
+  <circle r="5.5" fill="#2dd4bf" opacity="0.35">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M 95 58 C 180 16, 250 16, 335 58 C 420 16, 480 16, 565 58 C 650 16, 720 16, 805 58"/>
+  </circle>
+  <circle r="2.8" fill="#ffffff">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M 95 58 C 180 16, 250 16, 335 58 C 420 16, 480 16, 565 58 C 650 16, 720 16, 805 58"/>
+  </circle>
+
+  <!-- 4 Stage Nodes -->
+  <g transform="translate(95, 58)">
+    <circle r="10" fill="#0d1117" stroke="#2dd4bf" stroke-width="1.8"/>
+    <circle r="3.5" fill="#2dd4bf"/>
+    <text y="38" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">01 TELEMETRY</text>
+  </g>
+  <g transform="translate(335, 58)">
+    <circle r="10" fill="#0d1117" stroke="#2dd4bf" stroke-width="1.8"/>
+    <circle r="3.5" fill="#2dd4bf"/>
+    <text y="38" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">02 BOOLEANISATION</text>
+  </g>
+  <g transform="translate(565, 58)">
+    <circle r="10" fill="#0d1117" stroke="#2dd4bf" stroke-width="1.8"/>
+    <circle r="3.5" fill="#2dd4bf"/>
+    <text y="38" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">03 ESP32 TSETLIN</text>
+  </g>
+  <g transform="translate(805, 58)">
+    <circle r="10" fill="#0d1117" stroke="#2dd4bf" stroke-width="1.8"/>
+    <circle r="3.5" fill="#2dd4bf"/>
+    <text y="38" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">04 INTEGRITY &amp; IDS</text>
+  </g>
+</svg>

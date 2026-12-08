@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="100%" role="img" aria-label="Rakesh Reddy Yakkati — Ph.D. Researcher in ML, Edge AI and IoT Security">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1019"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="190" rx="16" fill="url(#bgGrad)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+    <line x1="0" y1="48" x2="900" y2="48"/>
+    <line x1="0" y1="96" x2="900" y2="96"/>
+    <line x1="0" y1="144" x2="900" y2="144"/>
+    <line x1="180" y1="0" x2="180" y2="190"/>
+    <line x1="360" y1="0" x2="360" y2="190"/>
+    <line x1="540" y1="0" x2="540" y2="190"/>
+    <line x1="720" y1="0" x2="720" y2="190"/>
+  </g>
+
+  <!-- Animated background signal wave -->
+  <path d="M 0 148 Q 75 112 150 148 T 300 148 T 450 148 T 600 148 T 750 148 T 900 148" fill="none" stroke="rgba(45,212,191,0.16)" stroke-width="1.5"/>
+  <path d="M 0 148 Q 75 112 150 148 T 300 148 T 450 148 T 600 148 T 750 148 T 900 148" fill="none" stroke="url(#lineGrad)" stroke-width="2.2" stroke-dasharray="140 760">
+    <animate attributeName="stroke-dashoffset" from="900" to="0" dur="4.2s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Status indicator -->
+  <circle cx="44" cy="44" r="5" fill="#2dd4bf">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="58" y="48" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.8">UNIVERSITY OF AGDER · GRIMSTAD, NORWAY</text>
+
+  <!-- Title & Subtitle -->
+  <text x="40" y="92" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">Rakesh Reddy Yakkati</text>
+  <text x="40" y="124" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Ph.D. Researcher in Machine Learning &amp; IoT Security · Tsetlin Machines · Edge AI (ESP32, Jetson, ROS)</text>
+
+  <!-- Right stat pill -->
+  <rect x="650" y="34" width="212" height="32" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="756" y="54" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">13 IEEE / ELSEVIER PAPERS</text>
+</svg>
